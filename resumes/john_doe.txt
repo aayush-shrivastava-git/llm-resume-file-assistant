@@ -1,0 +1,15 @@
+John Doe
+Python Backend Developer
+Email: john@example.test
+
+Summary
+Backend developer with 4 years of experience building REST APIs and data services.
+
+Skills
+Python, Django, FastAPI, PostgreSQL, Redis, Celery, Docker, Git.
+
+Experience
+Built Django REST APIs, designed PostgreSQL schemas, improved API response times, and implemented Celery background jobs.
+
+Education
+B.Tech Computer Science, 2020.

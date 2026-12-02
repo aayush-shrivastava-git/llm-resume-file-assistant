@@ -1,0 +1,15 @@
+Rahul Sharma
+Software Engineer
+Email: rahul@example.test
+
+Summary
+Software engineer with 3 years of experience in backend development and automation.
+
+Skills
+Python, Flask, SQL, MySQL, REST APIs, Linux, pytest.
+
+Experience
+Created Python automation scripts, integrated third-party APIs, and maintained SQL-backed services.
+
+Education
+B.E. Information Technology, 2021.
